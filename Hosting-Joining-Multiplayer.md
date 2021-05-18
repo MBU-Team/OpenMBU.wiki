@@ -8,4 +8,4 @@
 * Open the game console with ~
 * Type this command in and press enter: **connectManual("<IP of Host>:28000");**
 
-Replace _<IP of Host>_ with the ip address of host public IP
+Replace **<IP of Host>** with the ip address of host public IP
